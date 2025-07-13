@@ -1,0 +1,16 @@
+{
+  "_checkout": null,
+  "_output_dir": "/Users/tvelasquez/Documents/worldbreaker",
+  "_repo_dir": "/Users/tvelasquez/.cookiecutters/cookiecutter-hypermodern-python",
+  "_template": "gh:cjolowicz/cookiecutter-hypermodern-python",
+  "author": "Tim Velasquez",
+  "copyright_year": "2025",
+  "development_status": "Development Status :: 1 - Planning",
+  "email": "velasquez.tim117@gmail.com",
+  "friendly_name": "World Breaker",
+  "github_user": "Tim-Velasquez",
+  "license": "GPL-3.0",
+  "package_name": "worldbreaker_app",
+  "project_name": "worldbreaker_app",
+  "version": "0.0.0"
+}
