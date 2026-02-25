@@ -1,0 +1,24 @@
+[app]
+name = "worldbreaker"
+version = "0.1.0"
+debug = false
+
+[server]
+name = "Worldbreaker MCP"
+
+[fitness]
+default_units = "metric"   # "metric" or "imperial"
+
+[garmin]
+email = ""
+password = ""
+db_path = "data/garmin.db"
+
+[youtube]
+# YouTube channel URLs for fitness influencers to track
+# Format: https://www.youtube.com/@handle/videos
+channels = [
+    "https://www.youtube.com/@PanaSauce/videos",
+]
+max_videos = 5            # how many recent videos to fetch per channel
+fetch_transcripts = true  # whether to pull full transcripts
