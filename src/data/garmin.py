@@ -4,7 +4,7 @@ from datetime import date
 
 from garminconnect import Garmin, GarminConnectAuthenticationError
 
-from worldbreaker.config import config
+from config import config
 
 
 def _client() -> Garmin:

@@ -2,10 +2,10 @@ from __future__ import annotations
 
 from fastmcp import FastMCP
 
-from worldbreaker.config import config
-from worldbreaker.data.db import get_recent_activities, init_db
-from worldbreaker.data.youtube import fetch_all_influencer_videos
-from worldbreaker.prompts.templates import INFLUENCER_INSIGHTS, TRAINER_ANALYSIS
+from config import config
+from data.db import get_recent_activities, init_db
+from data.youtube import fetch_all_influencer_videos
+from prompts.templates import INFLUENCER_INSIGHTS, TRAINER_ANALYSIS
 
 mcp = FastMCP(config["server"]["name"])
 

@@ -1,7 +1,7 @@
 import tomllib
 from pathlib import Path
 
-_CONFIG_PATH = Path(__file__).parent.parent.parent / "config.toml"
+_CONFIG_PATH = Path(__file__).parent.parent / "config.toml"
 
 
 def load_config(path: Path = _CONFIG_PATH) -> dict:
