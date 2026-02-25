@@ -3,7 +3,7 @@ from __future__ import annotations
 import yt_dlp
 from youtube_transcript_api import YouTubeTranscriptApi
 
-from worldbreaker.config import config
+from config import config
 
 
 def _ydl_opts() -> dict:

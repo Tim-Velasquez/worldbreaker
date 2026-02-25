@@ -3,7 +3,7 @@ from __future__ import annotations
 import sqlite3
 from pathlib import Path
 
-from worldbreaker.config import config
+from config import config
 
 _DB_PATH = Path(config["garmin"]["db_path"])
 
